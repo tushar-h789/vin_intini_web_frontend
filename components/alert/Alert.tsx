@@ -1,0 +1,50 @@
+"use client";
+import { useEffect, useState } from "react";
+
+type Option = "success" | "danger" | (string & {});
+
+export function Alert({ type, children }: { type?: Option; children?: any }) {
+  const [property, setProperty] = useState({
+    color: "",
+    backgroundColor: "",
+    borderColor: "",
+  });
+
+  useEffect(() => {
+    switch (type) {
+      case "success":
+        setProperty({
+          color: "#3c763d",
+          backgroundColor: "#dff0d8",
+          borderColor: "#d6e9c6",
+        });
+        break;
+      case "danger":
+        setProperty({
+          color: "#a94442",
+          backgroundColor: "#f2dede",
+          borderColor: "#ebccd1",
+        });
+        break;
+
+      default:
+        break;
+    }
+  }, [type]);
+
+  return (
+    <>
+      <div
+        style={{
+          color: `${property.color}`,
+          background: `${property.backgroundColor}`,
+          borderColor: `${property.borderColor}`,
+        }}
+        className={`rounded-lg border-x 
+        border-y px-5 py-1.5 mb-3`}
+      >
+        {children}
+      </div>
+    </>
+  );
+}

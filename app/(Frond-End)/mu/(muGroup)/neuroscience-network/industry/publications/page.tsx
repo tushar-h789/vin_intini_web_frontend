@@ -1,0 +1,25 @@
+import PublicationSectionPart from "../../../psychology-network/industry/publications/_components/PublicationSectionPart";
+import { IndustryHeader } from "../_components";
+
+export default function PublicationsPage() {
+  return (
+    <div className="flex w-full flex-col">
+      <div className="flex w-full flex-1 flex-col">
+        {/* Desktop Header - Hidden on mobile */}
+        <div className="hidden md:block">
+          <IndustryHeader
+            title="Publications"
+            description="Explore new publications from the brain health community."
+          />
+        </div>
+
+        {/* Main Content */}
+        <div className="flex w-full flex-col items-start gap-10 py-6">
+          <div className="flex w-full flex-col items-start gap-6">
+            <PublicationSectionPart />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
