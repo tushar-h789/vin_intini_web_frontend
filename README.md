@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MindUnite
 
-## Getting Started
+A social web application for professional and community connections, with a focus on psychology and neuroscience.
 
-First, run the development server:
+[Live demo](https://vin-intini-web-frontend.vercel.app/)
+
+## Features
+
+- **Profiles and networks:** User profiles, posts, comments, connections, followers, and connection requests.
+- **Groups and messaging:** Community groups, invitations, messages, and notifications.
+- **Academic and professional resources:** Psychology and neuroscience network pages and an academic directory.
+- **Jobs and recruiting:** Browse, save, and apply for jobs; recruiters can post jobs and review applicants.
+- **Accounts and administration:** Registration, onboarding, email verification, two-factor authentication, account recovery, subscriptions, and an admin dashboard.
+
+## Tech stack
+
+Radix UI · Redux Toolkit · Stripe · Axios · Leaflet · Next.js · React · React Hook Form · Recharts · Socket.IO · Swiper · Zod · Tailwind CSS · TypeScript
+
+## Getting started
 
 ```bash
+git clone https://github.com/tushar-h789/vin_intini_web_frontend.git
+cd vin_intini_web_frontend
+npm install
+cp example.env.local .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Fill in the required variables in `.env.local` before running the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment Variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Copy `example.env.local` to `.env.local` and configure:
 
-## Learn More
+| Variable |
+| --- |
+| `NEXT_PUBLIC_API_BASE_URL` |
+| `NEXT_PUBLIC_PUSHER_APP_KEY` |
+| `NEXT_PUBLIC_PUSHER_APP_CLUSTER` |
 
-To learn more about Next.js, take a look at the following resources:
+## Available Scripts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm start` | Start the production server |
+| `npm run lint` | Run ESLint |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project Structure
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+vin_intini_web_frontend/
+├── app/  # Next.js App Router pages and layouts
+├── components/  # Reusable UI components
+├── config/  # Application configuration
+├── feature/  # Feature-specific functionality
+├── helper/  # Helper functions
+├── hooks/  # Custom React hooks
+├── lib/  # Shared utilities and libraries
+├── public/  # Static assets
+├── service/  # API and application services
+├── src/  # Application source code
+└── types/  # Shared TypeScript types
+```
